@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-22",
+      "change": "Updated the NTU speech synthesis and recognition course description to reflect its public practical notebooks and Week 12 slides on prosody, voice cloning and consent.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-21",
       "change": "Added UMUTeam speech-emotion examples for Spanish and English audio, text and multimodal inference. Clarified the ONNX model used in the audEERING emotion tutorial and replaced broad claims in two paralinguistics descriptions with factual wording.",
       "source": "daily review"

@@ -2486,7 +2486,7 @@
       "topics": ["speech synthesis", "speech recognition", "phonetic analysis", "unit selection", "neural vocoders", "evaluation"],
       "year": "2026 (Semester 1, AY 2026/27)",
       "cost": "free",
-      "description": "Public lecture slides and practical notebooks for a linguistics-oriented course on ASR and TTS. Covers acoustic features, dynamic time warping, HMMs, neural recognition, classical synthesis and neural vocoders, with examples from Singapore's multilingual speech environment. The classical TTS slides include formant synthesis and unit-selection exercises. Assumes phonetics and phonology; prior programming experience is not required. Some later syllabus topics do not yet have linked slides.",
+      "description": "Public lecture slides and practical notebooks for a linguistics-oriented course on ASR and TTS. Covers acoustic features, dynamic time warping, HMMs, neural recognition, classical synthesis and neural vocoders, with examples from Singapore's multilingual speech environment. The classical TTS slides include formant synthesis and unit-selection exercises. Assumes phonetics and phonology; prior programming experience is not required. The companion repository includes practical notebooks for Weeks 1-12; Week 12 slides cover prosody, voice cloning and consent.",
       "why": "Connects phonetic intuition to the stages of recognition and synthesis through visual explanations and scaffolded practical exercises.",
       "legacy_category": "courses",
       "topic": "speech-synthesis"
