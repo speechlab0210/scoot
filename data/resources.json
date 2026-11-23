@@ -605,9 +605,9 @@
         "quantization",
         "C/C++"
       ],
-      "year": "2026 (v1.9.5)",
+      "year": "2026 (v1.9.6)",
       "cost": "free",
-      "description": "Dependency-free C/C++ port of OpenAI's Whisper on the ggml tensor library: quantized CPU/GPU inference on laptops, phones, Raspberry Pi, and WebAssembly, no Python required, with bindings for many languages. v1.9.5 released October 2026; MIT.",
+      "description": "Dependency-free C/C++ port of OpenAI's Whisper on the ggml tensor library: quantized CPU/GPU inference on laptops, phones, Raspberry Pi, and WebAssembly, no Python required, with bindings for many languages. v1.9.6 released November 2026; MIT.",
       "why": "Supports local ASR demonstrations through C/C++ inference, quantization and CPU or GPU backends.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
@@ -2676,6 +2676,24 @@
       "description": "Author-published MOSIG course materials with public Beamer source and quiz questions. Covers ASR foundations and word error rate, end-to-end recognition, self-supervised learning, speech tokens, speech-language models, full-duplex dialogue and remaining evaluation challenges. A compiled PDF is linked. The source, slide text and original diagrams are MIT-licensed; figures reused from other sources retain their authors' rights.",
       "why": "Connects foundational ASR methods with contemporary speech-language models through lecture material and concept-check questions.",
       "topic": "speech-recognition"
+    },
+    {
+      "title": "VocalTractLab 2.4: articulatory synthesis and vocal-tract exploration",
+      "url": "https://www.vocaltractlab.de/index.php?page=vocaltractlab-about",
+      "org": "Peter Birkholz, TU Dresden",
+      "type": "tool",
+      "level": "intermediate",
+      "topics": [
+        "articulatory phonetics",
+        "vocal tract",
+        "articulatory synthesis",
+        "speech production"
+      ],
+      "year": "2025 (v2.4, December 5)",
+      "cost": "free",
+      "description": "Interactive software for studying speech production through vocal-tract modelling and articulatory synthesis. The Windows release provides a graphical interface and API, source code, example files and a public user manual. Distributed as free software under the GNU GPL.",
+      "why": "Connects vocal-tract configurations with speech production through an interactive model and supporting manual.",
+      "topic": "articulatory-phonetics"
     }
   ]
 }

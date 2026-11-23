@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-24",
+      "change": "Updated whisper.cpp to v1.9.6 and added VocalTractLab 2.4, an articulatory speech-synthesis tool with a public user manual.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-23",
       "change": "Updated sherpa-onnx to v2.0.3 and added MOSIG 2026 speech-recognition course materials, including public lecture source and concept-check questions.",
       "source": "daily review"
