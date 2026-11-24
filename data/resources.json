@@ -2694,6 +2694,26 @@
       "description": "Interactive software for studying speech production through vocal-tract modelling and articulatory synthesis. The Windows release provides a graphical interface and API, source code, example files and a public user manual. Distributed as free software under the GNU GPL.",
       "why": "Connects vocal-tract configurations with speech production through an interactive model and supporting manual.",
       "topic": "articulatory-phonetics"
+    },
+    {
+      "title": "Lana: acoustic analysis and speech annotation (preview)",
+      "url": "https://openlana.app/",
+      "org": "Aaron van Blerkom",
+      "type": "tool",
+      "level": "intermediate",
+      "topics": [
+        "acoustic phonetics",
+        "Praat",
+        "spectrograms",
+        "pitch and formants",
+        "speech annotation",
+        "TextGrid"
+      ],
+      "year": "2026 (v0.1 preview)",
+      "cost": "free",
+      "description": "Preview workbench combining Praat-based acoustic analysis with editable word, phone and speaker annotations. Public documentation explains analysis settings, TextGrid exchange and the limits of recognizer-generated phone timings. The browser demo replays prepared recognition results; desktop builds offer local models. Automated labels and boundaries need manual checking before duration measurements. GPL-3.0-or-later; individual model terms vary. An independent project built on Praat.",
+      "why": "Connects adjustable acoustic analysis with annotation review, including why automatic phone timings require checking against the spectrogram.",
+      "topic": "acoustic-phonetics"
     }
   ]
 }
