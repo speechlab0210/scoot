@@ -756,9 +756,9 @@
         "corpus building",
         "G2P"
       ],
-      "year": "2026 (v3.4.4)",
+      "year": "2026 (v3.4.5)",
       "cost": "free",
-      "description": "Command-line forced aligner producing word- and phone-level time alignments from audio plus transcripts, with pretrained acoustic models and harmonized IPA dictionaries for dozens of languages, G2P, and model adaptation. v3.4.4 released November 2026; MIT.",
+      "description": "Command-line forced aligner producing word- and phone-level time alignments from audio plus transcripts, with pretrained acoustic models and harmonized IPA dictionaries for dozens of languages, G2P, and model adaptation. v3.4.5 released November 2026; MIT.",
       "why": "Supports creating time-aligned speech corpora through a command-line forced-alignment workflow.",
       "legacy_category": "toolkits",
       "topic": "acoustic-phonetics"

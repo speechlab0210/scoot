@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-26",
+      "change": "Updated the Montreal Forced Aligner version note to v3.4.5.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-25",
       "change": "Added Lana, a preview tool for acoustic analysis and speech annotation, with public documentation and explicit limits on automatic phone timings.",
       "source": "daily review"
