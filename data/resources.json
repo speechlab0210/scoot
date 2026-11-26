@@ -681,7 +681,7 @@
         "flow matching",
         "diffusion transformer"
       ],
-      "year": "2025 (v1 model); package 1.1.22 in 2026",
+      "year": "2025 (v1 model); package 1.2.0 in 2026",
       "cost": "free",
       "description": "Zero-shot voice-cloning TTS using flow matching with a Diffusion Transformer, trained on 100k hours of multilingual data (Emilia). Provides training, fine-tuning, CLI, and Gradio inference. v1 base model released March 2025; code MIT, checkpoints CC-BY-NC.",
       "why": "Provides inference examples and training and fine-tuning guides for flow-matching speech synthesis.",
@@ -2541,7 +2541,7 @@
     },
     {
       "title": "Digital Signal Processing (Cambridge L314)",
-      "url": "https://www.cl.cam.ac.uk/teaching/2526/L314/materials.html",
+      "url": "https://www.cl.cam.ac.uk/teaching/2627/L314/materials.html",
       "org": "University of Cambridge (Markus Kuhn)",
       "type": "course",
       "level": "intermediate",
@@ -2553,9 +2553,9 @@
         "digital filters",
         "audio processing"
       ],
-      "year": "2025 (Michaelmas; 2025-26 course materials)",
+      "year": "2026 (Michaelmas; 2026-27 course materials)",
       "cost": "free",
-      "description": "Public lecture slides on sampling, convolution, FFTs, spectral estimation, FIR/IIR filters, modulation and compression, including audio and voice examples. Numerical exercises use Julia, MATLAB or Python/NumPy. The materials page links to past exam questions and solution notes. Assumes basic linear algebra. Lecture slides are free to read; the Assignment 2 sheet requires university sign-in, and enrollment and assessment are separate.",
+      "description": "Public lecture slides on sampling, convolution, FFTs, spectral estimation, FIR/IIR filters, modulation and compression, including audio and voice examples. Programming assignments use Julia and Pluto notebooks, with a public notebook of plots and numerical demonstrations. The materials page links to past exam questions and solution notes. Assumes basic linear algebra. Lecture slides are free to read; the Assignment 2 Part 2 sheet requires university sign-in, and enrollment and assessment are separate.",
       "why": "Connects frequency-domain theory to audio examples and numerical experiments, including sampling and spectral-estimation pitfalls.",
       "legacy_category": "courses",
       "topic": "signal-processing"

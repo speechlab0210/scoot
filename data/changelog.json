@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-27",
+      "change": "Updated Cambridge's Digital Signal Processing course to the 2026-27 materials, including Julia and Pluto notebooks; updated the F5-TTS package version to 1.2.0.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-26",
       "change": "Updated the Montreal Forced Aligner version note to v3.4.5.",
       "source": "daily review"
