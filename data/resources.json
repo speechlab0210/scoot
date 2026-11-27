@@ -1151,7 +1151,7 @@
       ],
       "year": "2025, v3 in 2026",
       "cost": "free",
-      "description": "Benchmark for full-duplex spoken dialogue models: pause handling, backchanneling, turn-taking and interruption management, scored with automatic metrics. v2 (Feb 2026) adds a real-time automated multi-turn examiner; v3 code and data released May 2026, adding tool use under disfluent speech.",
+      "description": "Benchmark for full-duplex spoken dialogue models: pause handling, backchanneling, turn-taking and interruption management, scored with automatic metrics. v2 (Feb 2026) adds a real-time automated multi-turn examiner; v3 code and data released May 2026, adding tool use under disfluent speech. The v1.0 CANDOR pause-handling and turn-taking subsets require separate access through BetterUp under the CANDOR Corpus License.",
       "why": "Emerging standard for evaluating real-time conversational speech-to-speech systems.",
       "legacy_category": "data",
       "topic": "databases"
