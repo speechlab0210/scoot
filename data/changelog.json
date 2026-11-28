@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-29",
+      "change": "Updated the MOSS-TTS organization credit to match its current project documentation.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-28",
       "change": "Clarified the separate access requirements and license for the CANDOR subsets of Full-Duplex-Bench.",
       "source": "daily review"
