@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "change": "Updated ESPnet to release 202612 and clarified the annotator background for SEP-28k.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-11-29",
       "change": "Updated the MOSS-TTS organization credit to match its current project documentation.",
       "source": "daily review"

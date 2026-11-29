@@ -527,9 +527,9 @@
         "diarization",
         "end-to-end"
       ],
-      "year": "2026 (release 202611)",
+      "year": "2026 (release 202612)",
       "cost": "free",
-      "description": "PyTorch toolkit with Kaldi-style recipes for ASR, TTS, speech translation, enhancement, diarization, SSL, and singing synthesis across dozens of corpora, plus a pretrained model zoo. Apache-2.0; release 202611 shipped on 23 October 2026.",
+      "description": "PyTorch toolkit with Kaldi-style recipes for ASR, TTS, speech translation, enhancement, diarization, SSL, and singing synthesis across dozens of corpora, plus a pretrained model zoo. Apache-2.0; release 202612 was published on 29 November 2026 (UTC).",
       "why": "Provides recipes from data preparation to evaluation across multiple speech-processing tasks.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
@@ -1928,7 +1928,7 @@
       ],
       "year": "2021, maintained",
       "cost": "free",
-      "description": "Open dataset of ~28,000 three-second podcast clips (plus ~4,000 FluencyBank clips) labeled for five stuttering event types (blocks, prolongations, sound/word repetitions, interjections) by three annotators. Labels and metadata on GitHub (dataset CC BY-NC 4.0); audio must be re-downloaded from the original podcast URLs, and as of October 2026 the Stuttering Is Cool and Strong Voices URLs return 404 (about 6,300 of 28,177 clips), while FluencyBank media require a TalkBank login.",
+      "description": "Open dataset of ~28,000 three-second podcast clips (plus ~4,000 FluencyBank clips) labeled for five stuttering event types (blocks, prolongations, sound/word repetitions, interjections) by three annotators who received training but were not clinicians. Labels and metadata on GitHub (dataset CC BY-NC 4.0); audio must be re-downloaded from the original podcast URLs, and as of October 2026 the Stuttering Is Cool and Strong Voices URLs return 404 (about 6,300 of 28,177 clips), while FluencyBank media require a TalkBank login.",
       "why": "Provides short-clip labels for studying stuttering-event detection and annotator agreement; audio availability depends on the original distributors.",
       "legacy_category": "clinical",
       "topic": "clinical"
