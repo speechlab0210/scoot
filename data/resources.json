@@ -662,9 +662,9 @@
         "on-device TTS",
         "VITS"
       ],
-      "year": "2026 (v1.8.0)",
+      "year": "2026 (v1.9.0)",
       "cost": "free",
-      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.8.0 was released in September 2026 under GPL-3.0. Each voice has a model card specifying its own license terms.",
+      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Each voice has a model card specifying its own license terms.",
       "why": "Provides a local speech-synthesis engine with command-line and Python interfaces and guides for training voices.",
       "legacy_category": "toolkits",
       "topic": "synthesis-toolkits"
@@ -793,9 +793,9 @@
         "voice activity detection",
         "speaker embedding"
       ],
-      "year": "2026 (v4.1.1)",
+      "year": "2026 (v4.2.0)",
       "cost": "free",
-      "description": "PyTorch toolkit for speaker diarization: voice activity detection, segmentation, speaker embeddings, and the open pretrained community-1 pipeline on Hugging Face. Downloading community-1 weights requires a Hugging Face access token and acceptance of its user conditions; a paid precision-2 API also exists. v4.1.1 released November 2026 and requires Python 3.11 or newer; code MIT. Most older tutorial notebooks target earlier APIs and may need updates.",
+      "description": "PyTorch toolkit for speaker diarization: voice activity detection, segmentation, speaker embeddings, and the open pretrained community-1 pipeline on Hugging Face. Downloading community-1 weights requires a Hugging Face access token and acceptance of its user conditions; a paid precision-2 API also exists. v4.2.0 released December 2026 and requires Python 3.11 or newer; code MIT. Most older tutorial notebooks target earlier APIs and may need updates.",
       "why": "Provides speaker-diarization components and pretrained pipelines that can be adapted to a target dataset.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
@@ -2714,6 +2714,25 @@
       "description": "Preview workbench combining Praat-based acoustic analysis with editable word, phone and speaker annotations. Public documentation explains analysis settings, TextGrid exchange and the limits of recognizer-generated phone timings. The browser demo replays prepared recognition results; desktop builds offer local models. Automated labels and boundaries need manual checking before duration measurements. GPL-3.0-or-later; individual model terms vary. An independent project built on Praat.",
       "why": "Connects adjustable acoustic analysis with annotation review, including why automatic phone timings require checking against the spectrogram.",
       "topic": "acoustic-phonetics"
+    },
+    {
+      "title": "MIT 9.35 Perception: hearing, vision and psychophysics",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/",
+      "org": "MIT OpenCourseWare / Josh McDermott",
+      "type": "course",
+      "level": "intermediate",
+      "topics": [
+        "hearing",
+        "psychoacoustics",
+        "sound localization",
+        "auditory scene analysis",
+        "speech perception"
+      ],
+      "year": "2024 (Spring course; recordings from 2023-2024)",
+      "cost": "free",
+      "description": "Open materials from an undergraduate course on hearing and vision, with lectures on frequency selectivity, sound localization, pitch, auditory scene analysis and speech perception. Includes lecture videos, reading lists, problem sets and illusion-lab instructions. The auditory lab asks learners to design sound stimuli around a scientific question and inspect their spectrograms. Introductory neuroscience is the stated prerequisite. OCW materials use CC BY-NC-SA 4.0 unless otherwise noted; external readings may have separate access and reuse terms.",
+      "why": "Connects hearing concepts and psychophysical methods with a concrete auditory-illusion design assignment.",
+      "topic": "auditory-phonetics"
     }
   ]
 }
