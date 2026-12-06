@@ -2733,6 +2733,25 @@
       "description": "Open materials from an undergraduate course on hearing and vision, with lectures on frequency selectivity, sound localization, pitch, auditory scene analysis and speech perception. Includes lecture videos, reading lists, problem sets and illusion-lab instructions. The auditory lab asks learners to design sound stimuli around a scientific question and inspect their spectrograms. Introductory neuroscience is the stated prerequisite. OCW materials use CC BY-NC-SA 4.0 unless otherwise noted; external readings may have separate access and reuse terms.",
       "why": "Connects hearing concepts and psychophysical methods with a concrete auditory-illusion design assignment.",
       "topic": "auditory-phonetics"
+    },
+    {
+      "title": "Speaking While Listening: full-duplex spoken dialogue survey",
+      "url": "https://github.com/MM-Speech/DuplexSurvey",
+      "org": "MM-Speech / Jingyu Lu and collaborators",
+      "type": "paper",
+      "level": "advanced",
+      "topics": [
+        "full-duplex dialogue",
+        "turn-taking",
+        "backchanneling",
+        "speech model architectures",
+        "evaluation"
+      ],
+      "year": "2026 (June preprint; companion repository)",
+      "cost": "free",
+      "description": "Survey and companion resource directory for full-duplex spoken dialogue. Presents the authors' frameworks for locating listening and speaking decisions in a model, describing interaction timing and user intent, and tracing dialogue through five states. Examples distinguish interruptions, listener acknowledgements, hesitation and unrelated speech. The repository links models, datasets and benchmarks; access terms vary across those linked resources.",
+      "why": "Helps readers compare conversational behavior separately from a system's model architecture.",
+      "topic": "speech-technology"
     }
   ]
 }

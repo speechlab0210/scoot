@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "change": "Added Speaking While Listening, a survey and companion directory for learning about full-duplex spoken dialogue architectures and interaction behavior.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-04",
       "change": "Updated Piper to v1.9.0, including its Python import rename, and pyannote.audio to v4.2.0. Added MIT's open Perception course materials covering hearing and psychophysics.",
       "source": "daily review"
