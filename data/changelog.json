@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "change": "Updated ESPnet to release 202612.post1, including its model-bundle loading security fix, and sherpa-onnx to v2.0.4.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-07",
       "change": "Added Speaking While Listening, a survey and companion directory for learning about full-duplex spoken dialogue architectures and interaction behavior.",
       "source": "daily review"

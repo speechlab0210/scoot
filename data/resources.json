@@ -527,9 +527,9 @@
         "diarization",
         "end-to-end"
       ],
-      "year": "2026 (release 202612)",
+      "year": "2026 (release 202612.post1)",
       "cost": "free",
-      "description": "PyTorch toolkit with Kaldi-style recipes for ASR, TTS, speech translation, enhancement, diarization, SSL, and singing synthesis across dozens of corpora, plus a pretrained model zoo. Apache-2.0; release 202612 was published on 29 November 2026 (UTC).",
+      "description": "PyTorch toolkit with Kaldi-style recipes for ASR, TTS, speech translation, enhancement, diarization, SSL, and singing synthesis across dozens of corpora, plus a pretrained model zoo. Apache-2.0; release 202612.post1 was published on 8 December 2026 (UTC) and includes a security fix for loading untrusted ESPnet3 model bundles.",
       "why": "Provides recipes from data preparation to evaluation across multiple speech-processing tasks.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
@@ -644,7 +644,7 @@
         "diarization",
         "embedded systems"
       ],
-      "year": "2026 (v2.0.3)",
+      "year": "2026 (v2.0.4)",
       "cost": "free",
       "description": "Deployment toolkit running ASR, TTS, speaker diarization, VAD, and enhancement fully offline via onnxruntime. Supports Android, iOS, Raspberry Pi, RISC-V, and x86 servers, with APIs in 12 programming languages. Toolkit code is Apache-2.0. A separate forced-alignment release provides Chinese acoustic models and pronunciation dictionaries; each model retains its original license.",
       "why": "One library takes models from the classroom to phones and embedded boards, no internet needed.",
