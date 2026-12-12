@@ -662,7 +662,7 @@
         "on-device TTS",
         "VITS"
       ],
-      "year": "2026 (v1.9.0)",
+      "year": "2026 (v1.9.1)",
       "cost": "free",
       "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Each voice has a model card specifying its own license terms.",
       "why": "Provides a local speech-synthesis engine with command-line and Python interfaces and guides for training voices.",
@@ -830,7 +830,7 @@
         "MOS prediction",
         "audio quality"
       ],
-      "year": "2024, v1.1.0 in 2026",
+      "year": "2024, v1.2.0 in 2026",
       "cost": "free",
       "description": "Evaluation toolkit wrapping 90+ speech, audio, and music metrics (MOS predictors, intelligibility, speaker similarity, WER, distributional measures) behind one Python interface with YAML configs; integrates with ESPnet. Actively developed; first tagged release v1.1.0 in September 2026; Apache-2.0.",
       "why": "One-stop objective evaluation for the generative speech era, where WER alone no longer suffices.",

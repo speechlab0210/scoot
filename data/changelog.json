@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-12",
+      "change": "Updated Piper to v1.9.1 and VERSA to v1.2.0 after reviewing their official releases.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-10",
       "change": "Updated ESPnet to release 202612.post1, including its model-bundle loading security fix, and sherpa-onnx to v2.0.4.",
       "source": "daily review"
