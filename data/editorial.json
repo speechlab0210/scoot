@@ -17,7 +17,7 @@
     "stats": [
       {
         "key": "benchmarks",
-        "n": "517",
+        "n": "518",
         "label": "benchmarks"
       },
       {
@@ -27,12 +27,12 @@
       },
       {
         "key": "models",
-        "n": "310",
+        "n": "314",
         "label": "models tracked"
       },
       {
         "key": "result_cells",
-        "n": "20,802",
+        "n": "20,810",
         "label": "sourced result cells"
       }
     ],
