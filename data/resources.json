@@ -664,7 +664,7 @@
       ],
       "year": "2026 (v1.9.1)",
       "cost": "free",
-      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Each voice has a model card specifying its own license terms.",
+      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Voice model cards document dataset licenses and training lineage. The project makes no license grant over voice models and recommends checking each voice's full training chain.",
       "why": "Provides a local speech-synthesis engine with command-line and Python interfaces and guides for training voices.",
       "legacy_category": "toolkits",
       "topic": "synthesis-toolkits"
@@ -775,7 +775,7 @@
         "Python",
         "signal processing"
       ],
-      "year": "2026 (v1.0.1)",
+      "year": "2026 (v1.1.0)",
       "cost": "free",
       "description": "Python library for audio and music analysis: loading, spectrograms, mel features, MFCCs, pitch tracking, beat detection, and visualization utilities. v1.0.0 (first stable-API release) released August 2026; ISC license.",
       "why": "Provides Python audio-analysis functions alongside tutorials and an API reference.",

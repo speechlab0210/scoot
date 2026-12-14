@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-15",
+      "change": "Updated librosa to version 1.1.0 and clarified Piper's engine, dataset and voice-model licensing distinctions.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-12",
       "change": "Updated Piper to v1.9.1 and VERSA to v1.2.0 after reviewing their official releases.",
       "source": "daily review"
