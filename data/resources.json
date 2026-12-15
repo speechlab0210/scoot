@@ -662,7 +662,7 @@
         "on-device TTS",
         "VITS"
       ],
-      "year": "2026 (v1.9.1)",
+      "year": "2026 (v1.9.2)",
       "cost": "free",
       "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Voice model cards document dataset licenses and training lineage. The project makes no license grant over voice models and recommends checking each voice's full training chain.",
       "why": "Provides a local speech-synthesis engine with command-line and Python interfaces and guides for training voices.",
@@ -1397,9 +1397,9 @@
         "voice privacy",
         "evaluation"
       ],
-      "year": "2026 edition (since 2020)",
+      "year": "2026 anonymization; 2027 Attacker Challenge",
       "cost": "free",
-      "description": "Biennial challenge benchmarking speaker anonymization: conceal speaker identity while preserving linguistic content and emotion. The fourth edition (2026) had English and multilingual tracks and concluded with a workshop at the SPSC Symposium co-located with Interspeech 2026 (26 September 2026); baselines, datasets, and evaluation code at github.com/Voice-Privacy-Challenge. Results, system descriptions, and workshop presentation materials are now available on the official site.",
+      "description": "Research challenges for evaluating speaker anonymization and resistance to speaker re-identification. VoicePrivacy 2026 results, system descriptions and workshop materials remain available. The Second VoicePrivacy Attacker Challenge at Interspeech 2027 evaluates anonymized speech in English and multilingual tracks using acoustic cues, recognized text or both; lower equal error rate indicates a stronger attacker. Public resources include data, trial lists and baseline code. Challenge scores and system descriptions are due 16 February 2027 at 23:59 AoE.",
       "why": "The reference evaluation framework for voice-privacy research.",
       "legacy_category": "frontier",
       "topic": "community"

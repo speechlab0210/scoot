@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "change": "Updated Piper to version 1.9.2 and added the VoicePrivacy 2027 Attacker Challenge tracks, resources and submission deadline.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-15",
       "change": "Updated librosa to version 1.1.0 and clarified Piper's engine, dataset and voice-model licensing distinctions.",
       "source": "daily review"
