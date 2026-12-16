@@ -2428,9 +2428,9 @@
       "type": "tutorial",
       "level": "intermediate",
       "topics": ["prosody", "intonation", "pitch", "speech annotation", "Praat"],
-      "year": "2026 conference demo",
+      "year": "2026 conference demo; LSA 2027 tutorial announced",
       "cost": "free",
-      "description": "A worked example shows how to annotate phrase boundaries and prominence, mark turning points in a pitch contour, and label pitch levels relative to a speaker's local range. The project site also links to its annotation guidelines, Praat plugin, and Speech Prosody 2026 demonstration.",
+      "description": "A worked example shows how to annotate phrase boundaries and prominence, mark turning points in a pitch contour, and label pitch levels relative to a speaker's local range. The project site also links to its annotation guidelines, Praat plugin, and Speech Prosody 2026 demonstration. A 90-minute beginner tutorial on intonation annotation is announced for LSA 2027.",
       "why": "Learners can follow one utterance across four annotation tiers to see how a change in pitch range affects the interpretation of pitch height.",
       "legacy_category": "foundations",
       "topic": "prosodics"

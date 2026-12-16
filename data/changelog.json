@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "change": "Added PoLaR's announced 90-minute beginner tutorial at LSA 2027 to its resource description.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-16",
       "change": "Updated Piper to version 1.9.2 and added the VoicePrivacy 2027 Attacker Challenge tracks, resources and submission deadline.",
       "source": "daily review"
