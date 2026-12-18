@@ -566,7 +566,7 @@
         "speech LLMs",
         "large-scale training"
       ],
-      "year": "2026 (NeMo Speech 3.0, v3.0.0)",
+      "year": "2026 (NeMo Speech 3.1, v3.1.0)",
       "cost": "free",
       "description": "NVIDIA's framework for training and deploying speech models: ASR (Parakeet, Canary, Nemotron streaming), TTS (Magpie), and speech LLMs with multi-GPU scaling. In 2026 the original NeMo repository was refocused on speech, audio and speech LLMs (last pre-split NeMo release: v2.7.3), with frequent model releases. Apache-2.0.",
       "why": "Supports training and deploying speech models with pretrained checkpoints and documented GPU requirements.",

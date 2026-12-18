@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "change": "Updated the NVIDIA NeMo Speech version to 3.1.0.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-17",
       "change": "Added PoLaR's announced 90-minute beginner tutorial at LSA 2027 to its resource description.",
       "source": "daily review"
