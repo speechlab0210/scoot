@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-21",
+      "change": "Added the University of Illinois ECE 537 course materials and diffsptk examples for speech analysis and synthesis.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-20",
       "change": "Added an Interspeech 2026 hands-on tutorial on training and evaluating speech language models. Corrected the Deep Learning for Audio course title and clarified which S3PRL files use CC BY-NC.",
       "source": "daily review"
