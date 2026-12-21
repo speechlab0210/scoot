@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-22",
+      "change": "Updated the icefall guide with a CPU-based YesNo example and LibriSpeech recognition recipes. Added an archived copy of the MATLAB Auditory and Speech Demos home page.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-21",
       "change": "Added the University of Illinois ECE 537 course materials and diffsptk examples for speech analysis and synthesis.",
       "source": "daily review"

@@ -588,7 +588,7 @@
       ],
       "year": "2026",
       "cost": "free",
-      "description": "Training recipes of the next-generation Kaldi stack, built on k2 (differentiable FSA/FST) and Lhotse: Zipformer transducers, CTC and MMI for ASR, plus TTS recipes. Trained models export to sherpa for deployment. Commits through mid-2026; Apache-2.0.",
+      "description": "Speech training recipes built on k2 and Lhotse. Start with the YesNo recognizer, which runs on a CPU. The LibriSpeech recipes let you compare CTC, MMI and transducer models with Zipformer encoders. The toolkit also includes VITS speech synthesis and supports deployment through sherpa. The code uses the Apache 2.0 license.",
       "why": "Connects speech-training recipes with sherpa deployment tools for testing models on different platforms.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
