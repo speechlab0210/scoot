@@ -2809,6 +2809,44 @@
       "description": "Python toolkit for using speech processing algorithms as differentiable PyTorch layers. A GPU example computes a spectrogram in two ways and checks that the results agree. Another estimates a filter from a recording, drives it first with a pitch-derived signal and then with noise, and saves both waveforms for listening.",
       "why": "Lets learners hear what changes when they vary the sound source while keeping the filter fixed.",
       "topic": "toolkits"
+    },
+    {
+      "title": "Speech and Audio Processing (IIT Guwahati)",
+      "url": "https://spinlabiitg.github.io/sap/",
+      "org": "Neeraj Kumar Sharma, IIT Guwahati",
+      "type": "course",
+      "level": "intro",
+      "topics": [
+        "spectrograms",
+        "speech production",
+        "source-filter model",
+        "linear prediction",
+        "speech coding"
+      ],
+      "year": "2026 (October)",
+      "cost": "free",
+      "description": "Compare spectrograms of the same sentence using windows from 4 to 40 ms. Short windows show the timing of bursts, while longer ones reveal the harmonics of vowels. The six modules use Indian English recordings and cover speech sounds, the source-filter model, linear prediction and speech coding.",
+      "why": "Move the analysis window from an /s/ to a vowel to see how their spectra differ.",
+      "topic": "signal-processing"
+    },
+    {
+      "title": "PCPT: A Preparation Course in PyTorch",
+      "url": "https://www.audiolabs-erlangen.de/resources/MIR/PCPT/PCPT.html",
+      "org": "International Audio Laboratories Erlangen",
+      "type": "course",
+      "level": "intermediate",
+      "topics": [
+        "digital signal processing",
+        "PyTorch",
+        "recursive filters",
+        "recurrent neural networks",
+        "onset detection"
+      ],
+      "year": "2026 (FAU University Press book based on the notebooks)",
+      "cost": "free",
+      "description": "Ten Jupyter notebooks introduce PyTorch through signal processing. Unit 9 shows how a recursive filter stores information from earlier samples and relates that memory to the hidden state of a recurrent neural network. Learners then train a network to detect when musical sounds begin. The lessons are free to read as HTML, and the exercises run on a CPU.",
+      "why": "Compare the impulse responses of four filters, then check an onset detector with precision, recall and F-measure.",
+      "topic": "signal-processing"
     }
   ]
 }
