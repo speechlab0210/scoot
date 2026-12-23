@@ -868,10 +868,10 @@
         "crowdsourced",
         "low-resource languages"
       ],
-      "year": "2017, v27 in 2026",
+      "year": "2026 (Scripted Speech v28.0 and Spontaneous Speech v6.0)",
       "cost": "free",
-      "description": "Crowdsourced read and spontaneous speech under CC0: over 42,000 hours across 295 languages (Scripted Speech v27, September 2026), plus a separate Spontaneous Speech set. Since October 2025 downloads are served exclusively through Mozilla Data Collective (free account). Primary source for low-resource-language ASR training and evaluation.",
-      "why": "Largest CC0 speech corpus; unmatched language coverage, actively growing.",
+      "description": "The December 2026 release includes 42,540 hours of read speech in 296 languages and over 550 hours of spontaneous speech in 89 languages. Mozilla corrected how it counted validation votes, so 87 locales have fewer validated hours even though the recordings remain available. Downloads require a Mozilla Data Collective account. Mozilla lists CC0 for computational use and separately prohibits mirroring the datasets.",
+      "why": "Check which clips count as validated before comparing recognition results across releases.",
       "legacy_category": "data",
       "topic": "databases"
     },
@@ -1094,8 +1094,8 @@
       ],
       "year": "2023, updated 2026",
       "cost": "free",
-      "description": "Public leaderboard comparing ASR systems by word error rate and inverse real-time factor on English short-form, long-form, and multilingual test sets. Evaluation scripts are available on GitHub. Viewing the results is free; hosted evaluation runs incur compute charges, and local evaluation is also documented.",
-      "why": "The practical answer to 'which ASR model should I use in 2026'.",
+      "description": "Compare word error rate (WER) and transcription speed (RTFx) across short and long English recordings and multilingual test sets. VoiceCodeBench also reports the percentage of annotated entities recovered correctly in 300 English workplace recordings. This score, CTEM, is separate from WER. Viewing results is free. The published evaluation scripts use paid computing jobs.",
+      "why": "Compare how often a recognizer gets key details right with how often it gets individual words wrong.",
       "legacy_category": "data",
       "topic": "databases"
     },
@@ -1130,10 +1130,10 @@
         "MOS",
         "shared task"
       ],
-      "year": "2005-2025, next 2027",
+      "year": "2027 (workshop on 9 September)",
       "cost": "free",
-      "description": "Long-running shared task in speech synthesis: teams build voices from a common database, compared through large listening tests (naturalness, similarity, intelligibility). 2025 edition ran at SSW13. Older challenge data and listening-test results downloadable via free license forms; some recent corpora restricted to participants.",
-      "why": "The canonical TTS evaluation campaign and a unique archive of human judgments.",
+      "description": "Teams compare speech synthesis systems through listening tests. The 2027 challenge asks systems to reproduce accents from São Paulo, Recife and Portugal while preserving speaker identity. The workshop takes place on 9 September 2027 in Maceió, Brazil. Some past datasets are free to download, others require participant access, and the 2027 event lists a registration fee.",
+      "why": "Past submissions and listening-test results let learners compare synthesized speech with listener judgments.",
       "legacy_category": "data",
       "topic": "speech-synthesis"
     },
@@ -2747,7 +2747,7 @@
         "speech model architectures",
         "evaluation"
       ],
-      "year": "2026 (June preprint; companion repository)",
+      "year": "2026 (EMNLP main conference, October)",
       "cost": "free",
       "description": "Survey and companion resource directory for full-duplex spoken dialogue. Presents the authors' frameworks for locating listening and speaking decisions in a model, describing interaction timing and user intent, and tracing dialogue through five states. Examples distinguish interruptions, listener acknowledgements, hesitation and unrelated speech. The repository links models, datasets and benchmarks; access terms vary across those linked resources.",
       "why": "Helps readers compare conversational behavior separately from a system's model architecture.",
@@ -2847,6 +2847,25 @@
       "description": "Ten Jupyter notebooks introduce PyTorch through signal processing. Unit 9 shows how a recursive filter stores information from earlier samples and relates that memory to the hidden state of a recurrent neural network. Learners then train a network to detect when musical sounds begin. The lessons are free to read as HTML, and the exercises run on a CPU.",
       "why": "Compare the impulse responses of four filters, then check an onset detector with precision, recall and F-measure.",
       "topic": "signal-processing"
+    },
+    {
+      "title": "NPFL123: Dialogue Systems",
+      "url": "https://ufal.mff.cuni.cz/node/1827",
+      "org": "Institute of Formal and Applied Linguistics, Charles University",
+      "type": "course",
+      "level": "intermediate",
+      "topics": [
+        "spoken dialogue",
+        "dialogue state tracking",
+        "speech recognition",
+        "speech synthesis",
+        "Python"
+      ],
+      "year": "Spring 2026",
+      "cost": "free",
+      "description": "Python assignments walk through building a spoken dialogue system. One exercise updates the probability of each cuisine preference after every turn in a restaurant conversation. Another compares speech recognition on spoken digits when recordings are split at random or by speaker. The assignment instructions are public. Lecture recordings use a private link, and graded submissions require a university account.",
+      "why": "The digit recognition exercise tests how well a recognizer handles speakers left out of fine-tuning.",
+      "topic": "speech-technology"
     }
   ]
 }

@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-24",
+      "change": "Added Charles University’s dialogue systems course and updated Common Voice, the Open ASR Leaderboard and the publication details for Speaking While Listening. Added an archived copy of the Blizzard Challenge overview and details of the 2027 workshop.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-23",
       "change": "Added IIT Guwahati lessons on reading speech spectrograms and AudioLabs Erlangen notebooks on recursive filters and neural networks.",
       "source": "daily review"
