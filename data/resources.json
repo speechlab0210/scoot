@@ -16,7 +16,7 @@
         "annotation",
         "scripting"
       ],
-      "year": "2026 (v7.0.03, continuously updated)",
+      "year": "2026 (v7.0.04, continuously updated)",
       "cost": "free",
       "description": "Free open-source software for speech analysis and synthesis: waveforms, spectrograms, and formant, pitch, and intensity tracking, plus TextGrid annotation and a scripting language. Cross-platform (Windows/Mac/Linux). Includes manuals and tutorials for phonetic measurement and scripting.",
       "why": "Connects spectrogram, pitch and formant analysis with time-aligned annotations and repeatable scripts.",
@@ -681,7 +681,7 @@
         "flow matching",
         "diffusion transformer"
       ],
-      "year": "2025 (v1 model); package 1.2.0 in 2026",
+      "year": "2025 (v1 model), package 1.2.1 in 2026",
       "cost": "free",
       "description": "Zero-shot voice-cloning TTS using flow matching with a Diffusion Transformer, trained on 100k hours of multilingual data (Emilia). Provides training, fine-tuning, CLI, and Gradio inference. v1 base model released March 2025; code MIT, checkpoints CC-BY-NC.",
       "why": "Provides inference examples and training and fine-tuning guides for flow-matching speech synthesis.",
@@ -1463,21 +1463,22 @@
       "topic": "community"
     },
     {
-      "title": "IEEE ASRU and SLT workshops",
-      "url": "https://attend.ieee.org/slt-2026/",
-      "org": "IEEE Signal Processing Society (SLTC)",
+      "title": "IEEE ASLI 2027 (formerly ASRU and SLT)",
+      "url": "https://2027.ieeeasli.org/call-for-papers/",
+      "org": "IEEE Signal Processing Society",
       "type": "event",
       "level": "advanced",
       "topics": [
-        "workshops",
+        "ASRU",
+        "SLT",
         "speech recognition",
         "spoken language understanding",
-        "networking"
+        "audio coding"
       ],
-      "year": "2026",
+      "year": "2027 (29 November–4 December, Singapore)",
       "cost": "paid",
-      "description": "Two biennial single-track IEEE workshops that alternate yearly: ASRU (2025 edition in Honolulu drew a record 447 submissions) and SLT 2026 (Palermo, 13-16 December). Cover ASR, spoken language understanding, dialog, and speech foundation models. The SLT 2026 site provides a public program, tutorial list and invited-talk information.",
-      "why": "Provides focused venues for presenting speech research and following tutorial, invited-talk and challenge programs.",
+      "description": "The IEEE International Conference on Audio, Speech, and Language Intelligence (ASLI) brings the ASRU and SLT workshops together. The first edition takes place in Singapore from 29 November to 4 December 2027. Regular papers are due 21 April 2027. The call covers topics from speech recognition and synthesis to audio coding and links to ASRU 2025 and SLT 2026 under Heritage and Scope.",
+      "why": "Readers can compare the research topics in the two workshop programs with the scope of the new conference.",
       "legacy_category": "community",
       "topic": "community"
     },
@@ -1679,7 +1680,7 @@
       ],
       "year": "2026, ongoing",
       "cost": "free",
-      "description": "The IEEE SPS technical committee behind ICASSP speech and language sessions and the ASRU/SLT and Odyssey workshops. Its free newsletter archive includes the Winter 2025 edition (December 2025), with committee reports on ICASSP speech-area reviewing, SLTC elections and the ASRU/SLT workshops; the TC pages separately list calls for papers and job postings.",
+      "description": "The committee organizes speech and language sessions at ICASSP and helps select workshops such as Odyssey. Its Fall 2026 newsletter explains how ASRU and SLT came together as ASLI, outlines the new Findings track and reports committee election results.",
       "why": "One free place to follow the IEEE speech community's workshops, review process and job postings.",
       "legacy_category": "community",
       "topic": "community"
@@ -2866,6 +2867,25 @@
       "description": "Python assignments walk through building a spoken dialogue system. One exercise updates the probability of each cuisine preference after every turn in a restaurant conversation. Another compares speech recognition on spoken digits when recordings are split at random or by speaker. The assignment instructions are public. Lecture recordings use a private link, and graded submissions require a university account.",
       "why": "The digit recognition exercise tests how well a recognizer handles speakers left out of fine-tuning.",
       "topic": "speech-technology"
+    },
+    {
+      "title": "Speech Emotion Recognition Benchmark on MSP-Podcast Test3",
+      "url": "https://lab-msp.com/MSP-Podcast_Competition/SERB/",
+      "org": "Multimodal Speech Processing Laboratory, Carnegie Mellon University",
+      "type": "benchmark",
+      "level": "advanced",
+      "topics": [
+        "speech emotion recognition",
+        "MSP-Podcast",
+        "classification",
+        "regression",
+        "evaluation"
+      ],
+      "year": "2025–2026 (year-round submissions)",
+      "cost": "free",
+      "description": "Compare two ways of describing emotion in the same speech recordings. One task predicts one of eight labels and uses macro-F1. The other predicts arousal, valence and dominance on a 1–7 scale and averages the three concordance correlation coefficients. The public leaderboards include both Interspeech 2025 entries and later submissions. Teams must register to submit. Academic access to the recordings requires a free agreement signed by the institution.",
+      "why": "The example CSV files show how predictions for the same utterance differ between a single emotion label and three numerical ratings.",
+      "topic": "paralinguistics"
     }
   ]
 }

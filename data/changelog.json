@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-25",
+      "change": "Added the year-round MSP-Podcast speech emotion benchmark, updated Praat to 7.0.04 and F5-TTS to 1.2.1, and linked an archived copy of the speech signal processing chapter. Updated the ASRU and SLT listing and the IEEE committee newsletter entry to cover the first ASLI conference in Singapore.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-24",
       "change": "Added Charles University’s dialogue systems course and updated Common Voice, the Open ASR Leaderboard and the publication details for Speaking While Listening. Added an archived copy of the Blizzard Challenge overview and details of the 2027 workshop.",
       "source": "daily review"

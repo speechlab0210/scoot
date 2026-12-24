@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T21:31:58.399587+00:00",
+  "checked_at": "2026-12-24T21:34:50.955068+00:00",
   "total": 301,
-  "dead": 10,
+  "dead": 11,
   "results": {
     "http://festvox.org/": {
       "status": 200,
@@ -32,7 +32,7 @@
     "http://spandh.dcs.shef.ac.uk/ed_arena/mad/mad/docs/mad.htm": {
       "status": 404,
       "ok": false,
-      "note": "unreachable on 37 consecutive daily checks (http 404)",
+      "note": "unreachable on 38 consecutive daily checks (http 404)",
       "archive": "https://web.archive.org/web/20240926155320/https://spandh.dcs.shef.ac.uk/ed_arena/mad/mad/docs/mad.htm"
     },
     "http://www.compare.openaudio.eu/": {
@@ -59,7 +59,7 @@
     "http://www.ee.oulu.fi/~kk/dtsp/tutoriaalit/Spanias.pdf": {
       "status": 0,
       "ok": false,
-      "note": "unreachable on 61 consecutive daily checks (timed out)",
+      "note": "unreachable on 62 consecutive daily checks (timed out)",
       "archive": "https://web.archive.org/web/20181024091231/http://www.ee.oulu.fi:80/~kk/dtsp/tutoriaalit/Spanias.pdf"
     },
     "http://www.elra.info/catalogues/": {
@@ -93,7 +93,7 @@
     "http://www.speech.kth.se/~matsb/speech_rec_course_2003/htk_tutorial.pdf": {
       "status": 404,
       "ok": false,
-      "note": "unreachable on 61 consecutive daily checks (http 404)",
+      "note": "unreachable on 62 consecutive daily checks (http 404)",
       "archive": "https://web.archive.org/web/20250815000553/https://www.speech.kth.se/~matsb/speech_rec_course_2003/htk_tutorial.pdf"
     },
     "https://aaivu.github.io/KuralHub/": {
@@ -150,10 +150,6 @@
       "ok": true
     },
     "https://arxiv.org/abs/2504.08528": {
-      "status": 200,
-      "ok": true
-    },
-    "https://attend.ieee.org/slt-2026/": {
       "status": 200,
       "ok": true
     },
@@ -220,7 +216,7 @@
     "https://eeweb.engineering.nyu.edu/~yao/EE3414/speech_coding.pdf": {
       "status": 0,
       "ok": false,
-      "note": "unreachable on 53 consecutive daily checks (TLS certificate rejected: unable to get local issuer certifi)",
+      "note": "unreachable on 54 consecutive daily checks (TLS certificate rejected: unable to get local issuer certifi)",
       "archive": "https://web.archive.org/web/20260518100017/https://eeweb.engineering.nyu.edu/~yao/EE3414/speech_coding.pdf"
     },
     "https://eleanorchodroff.com/tutorial/": {
@@ -537,7 +533,7 @@
     "https://labrosa.ee.columbia.edu/doc/HTKBook21/HTKBook.html": {
       "status": 0,
       "ok": false,
-      "note": "unreachable on 60 consecutive daily checks (TLS certificate rejected: unable to get local issuer certifi)",
+      "note": "unreachable on 61 consecutive daily checks (TLS certificate rejected: unable to get local issuer certifi)",
       "archive": "https://web.archive.org/web/20260520194909/https://labrosa.ee.columbia.edu/doc/HTKBook21/HTKBook.html"
     },
     "https://lms-spt.e-technik.uni-erlangen.de/info/about": {
@@ -873,6 +869,10 @@
       "status": 200,
       "ok": true
     },
+    "https://ufal.mff.cuni.cz/node/1827": {
+      "status": 200,
+      "ok": true
+    },
     "https://urgent-challenge.github.io/urgent2026/": {
       "status": 200,
       "ok": true
@@ -930,7 +930,7 @@
     "https://web.stanford.edu/class/cs224s/syllabus.html": {
       "status": 404,
       "ok": false,
-      "note": "unreachable on 61 consecutive daily checks (http 404)",
+      "note": "unreachable on 62 consecutive daily checks (http 404)",
       "archive": "https://web.archive.org/web/20200205000141/http://web.stanford.edu:80/class/cs224s/syllabus.html"
     },
     "https://www.amtoolbox.org/": {
@@ -989,12 +989,14 @@
     "https://www.edx.org/course/speech-recognition-systems-2": {
       "status": 404,
       "ok": false,
-      "note": "unreachable on 61 consecutive daily checks (http 404)",
+      "note": "unreachable on 62 consecutive daily checks (http 404)",
       "archive": "https://web.archive.org/web/20200804063447/https://www.edx.org/course/speech-recognition-systems-2"
     },
     "https://www.ee.columbia.edu/~dpwe/pubs/Ellis10-introspeech.pdf": {
-      "status": 200,
-      "ok": true
+      "status": 520,
+      "ok": false,
+      "note": "unreachable on 3 consecutive daily checks (http 520)",
+      "archive": "https://web.archive.org/web/20261206153424/https://www.ee.columbia.edu/~dpwe/pubs/Ellis10-introspeech.pdf"
     },
     "https://www.fon.hum.uva.nl/praat/": {
       "status": 200,
@@ -1089,7 +1091,7 @@
     "https://www.wiki.ed.ac.uk/spaces/BlizzardChallenge/overview": {
       "status": 0,
       "ok": false,
-      "note": "unreachable on 3 consecutive daily checks (timed out)",
+      "note": "unreachable on 4 consecutive daily checks (timed out)",
       "archive": "https://web.archive.org/web/20261014224623/https://www.wiki.ed.ac.uk/spaces/BlizzardChallenge/overview"
     },
     "https://www.wiley.com/en-us/Computational+Paralinguistics:+Emotion,+Affect+and+Personality+in+Speech+and+Language+Processing-p-9781119971368": {
