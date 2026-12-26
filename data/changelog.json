@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "change": "Clarified VERSA's licensing note (its LICENSE lists Apache 2.0, while the README badge labels it MIT), added the Hugging Face Audio Course certificate requirements, and updated the YODAS link to yodas3.1 with both of the license statements given on its dataset page.",
+      "source": "owner request"
+    },
+    {
       "date": "2026-12-25",
       "change": "Added the year-round MSP-Podcast speech emotion benchmark, updated Praat to 7.0.04 and F5-TTS to 1.2.1, and linked an archived copy of the speech signal processing chapter. Updated the ASRU and SLT listing and the IEEE committee newsletter entry to cover the first ASLI conference in Singapore.",
       "source": "daily review"

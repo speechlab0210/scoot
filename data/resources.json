@@ -390,7 +390,7 @@
       ],
       "year": "2023, open-source and still available",
       "cost": "free",
-      "description": "Hands-on course on transformers for audio: audio data handling and architectures, then building ASR, TTS and audio classification systems with the Hugging Face ecosystem. Text lessons with runnable code, quizzes and a free completion certificate; fully open source and free.",
+      "description": "Hands-on course on transformers for audio: audio data handling and architectures, then building ASR, TTS and audio classification systems with the Hugging Face ecosystem. Text lessons with runnable code, quizzes and a free completion certificate; fully open source and free. The course introduction specifies completing 80% of the hands-on exercises for the completion certificate (100% for honors).",
       "why": "Best free hands-on route from transformer knowledge to working speech systems.",
       "legacy_category": "courses",
       "topic": "ann"
@@ -832,7 +832,7 @@
       ],
       "year": "2024, v1.2.0 in 2026",
       "cost": "free",
-      "description": "Evaluation toolkit wrapping 90+ speech, audio, and music metrics (MOS predictors, intelligibility, speaker similarity, WER, distributional measures) behind one Python interface with YAML configs; integrates with ESPnet. Actively developed; first tagged release v1.1.0 in September 2026; Apache-2.0.",
+      "description": "Evaluation toolkit wrapping 90+ speech, audio, and music metrics (MOS predictors, intelligibility, speaker similarity, WER, distributional measures) behind one Python interface with YAML configs; integrates with ESPnet. Actively developed; first tagged release v1.1.0 in September 2026. The project's LICENSE lists Apache 2.0, while the README badge labels it MIT.",
       "why": "One-stop objective evaluation for the generative speech era, where WER alone no longer suffices.",
       "legacy_category": "toolkits",
       "topic": "synthesis-toolkits"
@@ -915,7 +915,7 @@
     },
     {
       "title": "YODAS v3",
-      "url": "https://huggingface.co/datasets/espnet/yodas3",
+      "url": "https://huggingface.co/datasets/espnet/yodas3.1",
       "org": "WAVLab (CMU) / ESPnet",
       "type": "dataset",
       "level": "advanced",
@@ -927,7 +927,7 @@
       ],
       "year": "2026 (v3)",
       "cost": "free",
-      "description": "Over 1.1 million hours of multilingual web audio in 100+ languages, released under CC BY 3.0. The v3 release is distinct from YODAS v1 and v2. It includes transcripts and English translations where available, timing information, and audio-quality metadata; downloadable in WebDataset format.",
+      "description": "Over 1.1 million hours of multilingual web audio in 100+ languages. The repository metadata lists CC BY 4.0, while its description says the source audio was originally released under CC BY 3.0. Check the applicable terms before reuse. The v3 release is distinct from YODAS v1 and v2. It includes transcripts and English translations where available, timing information, and audio-quality metadata; downloadable in WebDataset format.",
       "why": "Supports multilingual ASR, speech synthesis, and audio representation learning with documented data and metadata.",
       "legacy_category": "data",
       "topic": "databases"
