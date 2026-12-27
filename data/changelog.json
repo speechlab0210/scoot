@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "change": "The TED-LIUM VM demo now links to the original team’s Vagrant project. Added a keynote on speaker adaptation, the revised Blizzard 2027 tasks and registration deadline, and the VoicePrivacy 2027 ranking rules.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-26",
       "change": "Clarified VERSA's licensing note (its LICENSE lists Apache 2.0, while the README badge labels it MIT), added the Hugging Face Audio Course certificate requirements, and updated the YODAS link to yodas3.1 with both of the license statements given on its dataset page.",
       "source": "owner request"

@@ -1132,7 +1132,7 @@
       ],
       "year": "2027 (workshop on 9 September)",
       "cost": "free",
-      "description": "Teams compare speech synthesis systems through listening tests. The 2027 challenge asks systems to reproduce accents from São Paulo, Recife and Portugal while preserving speaker identity. The workshop takes place on 9 September 2027 in Maceió, Brazil. Some past datasets are free to download, others require participant access, and the 2027 event lists a registration fee.",
+      "description": "Teams compare speech synthesis systems through listening tests. In 2027, teams synthesize spontaneous Portuguese speech in the accents of São Paulo, Recife and Portugal while preserving speaker identity. Both tasks use target speakers absent from the supplied training data. PH1 requires open code, model weights and training data. PH2 has no such requirement. Team registration closes on 12 February 2027. The workshop takes place on 9 September in Maceió, Brazil. Some past datasets are free to download, others require participant access, and the 2027 event lists a registration fee.",
       "why": "Past submissions and listening-test results let learners compare synthesized speech with listener judgments.",
       "legacy_category": "data",
       "topic": "speech-synthesis"
@@ -1399,7 +1399,7 @@
       ],
       "year": "2026 anonymization; 2027 Attacker Challenge",
       "cost": "free",
-      "description": "Research challenges for evaluating speaker anonymization and resistance to speaker re-identification. VoicePrivacy 2026 results, system descriptions and workshop materials remain available. The Second VoicePrivacy Attacker Challenge at Interspeech 2027 evaluates anonymized speech in English and multilingual tracks using acoustic cues, recognized text or both; lower equal error rate indicates a stronger attacker. Public resources include data, trial lists and baseline code. Challenge scores and system descriptions are due 16 February 2027 at 23:59 AoE.",
+      "description": "The 2027 VoicePrivacy Attacker Challenge tests whether speakers can be identified from anonymized speech using sound, transcript text or both. Teams may enter either or both tracks and choose which systems to test. The English track has seven systems and the multilingual track has four. Each system has its own ranking. A lower equal error rate means the attacker identifies speakers more reliably. Scores and system descriptions are due 16 February 2027 at 23:59 AoE. Rankings will be announced on 30 April 2027. The site also links to data, trial lists, baseline code and the 2026 results.",
       "why": "The reference evaluation framework for voice-privacy research.",
       "legacy_category": "frontier",
       "topic": "community"
@@ -2886,6 +2886,24 @@
       "description": "Compare two ways of describing emotion in the same speech recordings. One task predicts one of eight labels and uses macro-F1. The other predicts arousal, valence and dominance on a 1–7 scale and averages the three concordance correlation coefficients. The public leaderboards include both Interspeech 2025 entries and later submissions. Teams must register to submit. Academic access to the recordings requires a free agreement signed by the institution.",
       "why": "The example CSV files show how predictions for the same utterance differ between a single emotion label and three numerical ratings.",
       "topic": "paralinguistics"
+    },
+    {
+      "title": "Standing on the shoulders of giants (SLT 2026 keynote)",
+      "url": "https://speech.zone/courses/one-off/slt-2026-keynote/",
+      "org": "Simon King, speech.zone",
+      "type": "tutorial",
+      "level": "intermediate",
+      "topics": [
+        "speech synthesis",
+        "speaker adaptation",
+        "hidden Markov models",
+        "neural text-to-speech"
+      ],
+      "year": "2026",
+      "cost": "free",
+      "description": "How can a speech synthesizer learn a new voice from a short recording? Simon King compares speaker adaptation in hidden Markov models with fine-tuning and speaker embeddings in neural systems. The keynote page includes slides, a video with a time-linked transcript and an annotated reading list.",
+      "why": "The diagrams show why updating only the parameters supported by a short recording can produce an inconsistent voice.",
+      "topic": "speech-synthesis"
     }
   ]
 }

@@ -783,7 +783,7 @@
               "group": "Kaldi",
               "text": "There are Speech Kitchen Kaldi demos.",
               "links": [
-                { "label": "TED-LIUM VM demo", "href": "https://web.archive.org/web/20180821055936/http://speechkitchen.org/tedlium-vm/" },
+                { "label": "TED-LIUM VM demo", "href": "https://github.com/srvk/tedlium" },
                 { "label": "Interaction in virtual worlds VM demo", "href": "https://web.archive.org/web/20180821051909/http://speechkitchen.org/interaction-in-virtual-worlds-vm/" }
               ]
             },

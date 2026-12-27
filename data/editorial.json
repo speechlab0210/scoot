@@ -13,11 +13,11 @@
     "repo_url": "https://github.com/speechlab0210/spoken-llm-benchmarks",
     "paper_url": "https://github.com/speechlab0210/spoken-llm-benchmarks/blob/main/paper/PAPER.md",
     "blurb": "Explore benchmarks for spoken language models, the capabilities they measure, and reported model results with links to the source papers.",
-    "asof": "2026-12-22",
+    "asof": "2026-12-26",
     "stats": [
       {
         "key": "benchmarks",
-        "n": "536",
+        "n": "544",
         "label": "benchmarks"
       },
       {
@@ -27,12 +27,12 @@
       },
       {
         "key": "models",
-        "n": "335",
+        "n": "360",
         "label": "models tracked"
       },
       {
         "key": "result_cells",
-        "n": "21,840",
+        "n": "22,635",
         "label": "sourced result cells"
       }
     ],
