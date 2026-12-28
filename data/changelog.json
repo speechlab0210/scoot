@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "change": "Added the MOSAIC and Rimay challenges, updated Piper to v1.9.3 and expanded the Interspeech schedule and ISCA grant guidance. Documented an audio access issue with UCLA’s 1970 Abaza word list.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-28",
       "change": "The TED-LIUM VM demo now links to the original team’s Vagrant project. Added a keynote on speaker adaptation, the revised Blizzard 2027 tasks and registration deadline, and the VoicePrivacy 2027 ranking rules.",
       "source": "daily review"

@@ -155,7 +155,7 @@
       ],
       "year": "2007 launch",
       "cost": "free",
-      "description": "The UCLA Phonetics Laboratory archive documents over 200 languages with recordings, phonetic transcriptions, and field notes. The language index and Abaza recording page are accessible. The WAV link for the 1970 Abaza word list currently returns a text pointer instead of playable audio.",
+      "description": "The UCLA Phonetics Laboratory archive covers more than 200 languages. Entries pair recordings with phonetic transcriptions and, where available, scans of field notes. On 29 December 2026, both the WAV and MP3 links for the 1970 Abaza word list returned Git LFS text pointers instead of playable audio.",
       "why": "Primary cross-linguistic phonetic data behind 'Sounds of the World's Languages.'",
       "legacy_category": "foundations",
       "topic": "phonetics"
@@ -662,9 +662,9 @@
         "on-device TTS",
         "VITS"
       ],
-      "year": "2026 (v1.9.2)",
+      "year": "2026 (v1.9.3)",
       "cost": "free",
-      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. Version 1.9.0 was released in December 2026 under GPL-3.0. Python imports now use piper_tts; the PyPI distribution remains piper-tts, and legacy piper imports are deprecated. Voice model cards document dataset licenses and training lineage. The project makes no license grant over voice models and recommends checking each voice's full training chain.",
+      "description": "Local neural speech synthesis with VITS-based voices in dozens of languages. The engine runs on Raspberry Pi-class hardware and powers Home Assistant voice. It succeeds rhasspy/piper, archived in October 2025. The engine is licensed under GPL-3.0. Version 1.9.3 improves how it reads number ranges in Chinese and prevents the command line from overwriting an input text file with WAV audio. Use piper_tts for Python imports and piper-tts for installation from PyPI. The older piper imports are deprecated. Voice model cards document dataset licenses and training lineage. The project makes no license grant over voice models and recommends checking each voice's full training chain.",
       "why": "Provides a local speech-synthesis engine with command-line and Python interfaces and guides for training voices.",
       "legacy_category": "toolkits",
       "topic": "synthesis-toolkits"
@@ -1438,8 +1438,8 @@
       ],
       "year": "2026, next 2027",
       "cost": "paid",
-      "description": "The largest annual conference on speech science and technology, spanning phonetics to neural speech models. Interspeech 2026 was held in Sydney (28 September-1 October 2026); next: São Paulo (29 August-2 September 2027), San Antonio (2028), Athens (2029). Students get reduced registration, volunteer positions, mentoring events, and eligibility for ISCA travel grants.",
-      "why": "The field's central venue; nearly every speech student publishes or networks here first.",
+      "description": "ISCA’s annual conference covers speech science and technology. Interspeech 2026 took place in Sydney. The next edition runs from 29 August to 2 September 2027 in São Paulo, Brazil. ISCA also lists San Antonio (3–8 September 2028), Athens (16–20 September 2029) and Granada (2–6 September 2031). The 2030 venue is still to be announced.",
+      "why": "The schedule lists dates, host cities and chairs, with links to individual conference sites as they become available.",
       "legacy_category": "community",
       "topic": "community"
     },
@@ -1569,7 +1569,7 @@
       ],
       "year": "2026, ongoing",
       "cost": "free",
-      "description": "Grants for students and early-career researchers attending ISCA-organized or ISCA-supported conferences, workshops, and training schools; cover early registration and possibly accommodation. Travel expenses are covered only exceptionally. Applicants are normally expected to have an accepted paper, document other funding sought, and have no prior ISCA grant. Applications that do not meet every criterion may still be considered; awards depend on the available budget. Researchers from low-income countries or special situations may also apply.",
+      "description": "ISCA grants can cover early registration and sometimes accommodation for students and early-career researchers attending supported conferences, workshops and training schools. Travel funding is exceptional. Applicants normally need an accepted paper, details of other funding and no previous ISCA grant. ISCA also considers exceptions, including applications from researchers in low-income countries. Apply by the event’s stated deadline. If none is given, use the early registration date.",
       "why": "Explains eligibility, funding priorities and application timing for attending ISCA-supported events.",
       "legacy_category": "community",
       "topic": "community"
@@ -2904,6 +2904,44 @@
       "description": "How can a speech synthesizer learn a new voice from a short recording? Simon King compares speaker adaptation in hidden Markov models with fine-tuning and speaker embeddings in neural systems. The keynote page includes slides, a video with a time-linked transcript and an annotated reading list.",
       "why": "The diagrams show why updating only the parameters supported by a short recording can produce an inconsistent voice.",
       "topic": "speech-synthesis"
+    },
+    {
+      "title": "MOSAIC 2027 (Mixed-language Open Speech)",
+      "url": "https://mosaic-challenge.github.io/",
+      "org": "MOSAIC Challenge organizers",
+      "type": "challenge",
+      "level": "advanced",
+      "topics": [
+        "code-switching",
+        "speaker clustering",
+        "language identification",
+        "speech recognition",
+        "computational efficiency"
+      ],
+      "year": "2027",
+      "cost": "free",
+      "description": "Systems must group recordings by speaker, label the language of each token and transcribe speech that can switch languages mid-utterance. The main ranking weights languages equally. Separate CPU, GPU and API rankings give 75% weight to accuracy rank and 25% to efficiency rank. Submissions close on 1 February 2027. Use version 2 for both training and blind evaluation to avoid overlap. The files are public, but redistribution depends on the source terms.",
+      "why": "The worked example shows how each language contributes to the final score. A comparison of two baseline systems includes both accuracy and computing costs.",
+      "topic": "community"
+    },
+    {
+      "title": "Rimay Challenge 2027 (Puno Quechua)",
+      "url": "https://quechuabase.github.io/rimay-challenge/",
+      "org": "Rimay Challenge organizers with Illariy Ch’aska",
+      "type": "challenge",
+      "level": "advanced",
+      "topics": [
+        "Puno Quechua",
+        "automatic speech recognition",
+        "speech synthesis",
+        "low-resource speech",
+        "speaker anonymization"
+      ],
+      "year": "2027",
+      "cost": "free",
+      "description": "Teams can transcribe read and spontaneous Puno Quechua from new speakers, synthesize anonymized voices, or enter both tracks. Training recordings require a Mozilla Data Collective account and agreement to the data-use rules. Register by 11 January 2027 and submit results by 31 January, both at 23:59 AoE. Ranking also requires a system description paper by 9 February.",
+      "why": "The public baselines and speaker splits let learners compare recognition errors on read and spontaneous speech and study how synthesis systems protect speaker identity.",
+      "topic": "community"
     }
   ]
 }
