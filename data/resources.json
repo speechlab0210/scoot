@@ -350,10 +350,10 @@
         "attention",
         "end-to-end speech recognition"
       ],
-      "year": "2026 (Fall), offered every semester",
+      "year": "2027 (Spring)",
       "cost": "free",
-      "description": "Semester-long CMU deep learning course from speech faculty; lecture and recitation recordings are publicly viewable on the course YouTube channel, with slides posted each semester. The homework sequence culminates in an attention-based end-to-end speech recognizer, a common on-ramp to neural speech work.",
-      "why": "Complete free lecture videos; speech-flavoured assignments bridge general deep learning to ASR.",
+      "description": "The Spring 2027 syllabus moves from recurrent networks to sequence models, connectionist temporal classification (CTC), beam search and attention. As recordings become available, anyone can watch lectures and recitations on the course channel. The F26 link leads to the Fall 2026 course.",
+      "why": "Lectures 15 and 16 introduce CTC and show how blank symbols and beam search fit into speech recognition.",
       "legacy_category": "courses",
       "topic": "ann"
     },
@@ -467,9 +467,9 @@
         "speech enhancement",
         "PyTorch"
       ],
-      "year": "2025 (autumn iteration; 2026 iteration in progress)",
+      "year": "2025 (linked edition) and 2026 (current syllabus)",
       "cost": "free",
-      "description": "Graduate course repository updated each autumn; this link is the complete 2025 iteration (the 2026 iteration is being built on the repository's default branch): lecture and seminar notebooks on CTC-based ASR, source separation and denoising, TTS and neural vocoders, with demanding PyTorch homework. Lecture recordings are in Russian, with English recordings for some weeks; code and homework are in English.",
+      "description": "The linked 2025 edition pairs lectures with assignments on speech recognition, audiovisual speech separation and neural vocoders. Recordings are in Russian, with English versions for selected weeks. The 2026 syllabus on the repository home page lists practical sessions on speech alignment and vocoder artifacts.",
       "why": "Rigorous implementation-first coverage; assignments mirror real speech research engineering.",
       "legacy_category": "courses",
       "topic": "ann"
@@ -2901,7 +2901,7 @@
       ],
       "year": "2026",
       "cost": "free",
-      "description": "How can a speech synthesizer learn a new voice from a short recording? Simon King compares speaker adaptation in hidden Markov models with fine-tuning and speaker embeddings in neural systems. The keynote page includes slides, a video with a time-linked transcript and an annotated reading list.",
+      "description": "What can earlier work on speaker adaptation teach us about zero-shot text-to-speech? Simon King explores how citations can miss connections between neural synthesis and older methods based on hidden Markov models. He compares how the two approaches adapt to a new speaker with little recorded speech. The page includes slides, a video with a time-linked transcript and an annotated reading list.",
       "why": "The diagrams show why updating only the parameters supported by a short recording can produce an inconsistent voice.",
       "topic": "speech-synthesis"
     },
@@ -2942,6 +2942,43 @@
       "description": "Teams can transcribe read and spontaneous Puno Quechua from new speakers, synthesize anonymized voices, or enter both tracks. Training recordings require a Mozilla Data Collective account and agreement to the data-use rules. Register by 11 January 2027 and submit results by 31 January, both at 23:59 AoE. Ranking also requires a system description paper by 9 February.",
       "why": "The public baselines and speaker splits let learners compare recognition errors on read and spontaneous speech and study how synthesis systems protect speaker identity.",
       "topic": "community"
+    },
+    {
+      "title": "diffTLM: Reconstructing the Vocal Tract",
+      "url": "https://people.csail.mit.edu/echen/vocal-tract/",
+      "org": "Eric Ming Chen, Jin Woo Lee and Vincent Sitzmann (MIT and KAIST)",
+      "type": "tool",
+      "level": "intermediate",
+      "topics": [
+        "vocal tract",
+        "articulatory synthesis",
+        "vowels",
+        "acoustic tubes",
+        "inverse modelling"
+      ],
+      "year": "2026",
+      "cost": "free",
+      "description": "Drag the outline of an acoustic tube to change its shape and compare the resulting frequency response with a target vowel. The WebGPU demo also fits a tube model to a speech sample and displays the original and reconstructed spectrograms. The simulator estimates the shape from sound. Separate examples pair reference MRI videos with model reconstructions.",
+      "why": "Try changing the width of the tube in two places and watch which peaks shift in the frequency response.",
+      "topic": "articulatory-phonetics"
+    },
+    {
+      "title": "UCU Audio Processing Course",
+      "url": "https://github.com/VSydorskyy/ucu_audio_processing_course",
+      "org": "Volodymyr Sydorskyi and the UCU course team",
+      "type": "course",
+      "level": "advanced",
+      "topics": [
+        "speech recognition",
+        "speaker diarization",
+        "CTC decoding",
+        "speech synthesis"
+      ],
+      "year": "2025 (course citation), 2026 assignments",
+      "cost": "free",
+      "description": "The course covers speaker diarization, speech recognition and synthesis. In Module 4, a two-step example shows why choosing the most likely symbol at each step can miss the most likely transcript. Three paths produce the letter “a”, and their probabilities add up to 0.52. The path with two blanks has a probability of 0.48. The notebooks are free to read. Some diarization exercises require accepting model access terms.",
+      "why": "Compare the worked decoding example in Module 4 with the error analysis in Module 3, which separates missed speech, false alarms and speaker confusion.",
+      "topic": "ann"
     }
   ]
 }

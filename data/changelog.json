@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "change": "Added the diffTLM vocal tract demo and the UCU Audio Processing Course. Updated the CMU and HSE course guides and expanded the SLT 2026 keynote summary.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-29",
       "change": "Added the MOSAIC and Rimay challenges, updated Piper to v1.9.3 and expanded the Interspeech schedule and ISCA grant guidance. Documented an audio access issue with UCLA’s 1970 Abaza word list.",
       "source": "daily review"
