@@ -2939,7 +2939,7 @@
       ],
       "year": "2027",
       "cost": "free",
-      "description": "Teams can transcribe read and spontaneous Puno Quechua from new speakers, synthesize anonymized voices, or enter both tracks. Training recordings require a Mozilla Data Collective account and agreement to the data-use rules. Register by 11 January 2027 and submit results by 31 January, both at 23:59 AoE. Ranking also requires a system description paper by 9 February.",
+      "description": "Teams can transcribe read and spontaneous Puno Quechua from new speakers, synthesize anonymized voices or enter both tracks. Training recordings require a Mozilla Data Collective account and agreement to the data terms. Teams that train on the public Common Voice test split cannot compare their scores on that split with the baselines. The separate blind test is for automatic evaluation only. Register by 11 January 2027 to receive it on 13 January. Submissions close on 31 January. Ranking requires a system description paper by 9 February. All deadlines are at 23:59 AoE. As of 30 December 2026, the organizers had yet to announce the official scoring scripts and submission checks.",
       "why": "The public baselines and speaker splits let learners compare recognition errors on read and spontaneous speech and study how synthesis systems protect speaker identity.",
       "topic": "community"
     },
@@ -2979,6 +2979,42 @@
       "description": "The course covers speaker diarization, speech recognition and synthesis. In Module 4, a two-step example shows why choosing the most likely symbol at each step can miss the most likely transcript. Three paths produce the letter “a”, and their probabilities add up to 0.52. The path with two blanks has a probability of 0.48. The notebooks are free to read. Some diarization exercises require accepting model access terms.",
       "why": "Compare the worked decoding example in Module 4 with the error analysis in Module 3, which separates missed speech, false alarms and speaker confusion.",
       "topic": "ann"
+    },
+    {
+      "title": "Acoustic Phonetics Lab Manual and Praat Tutorials",
+      "url": "https://tkettig.github.io/acoustic_phonetics.html",
+      "org": "Thomas Kettig, York University",
+      "type": "tutorial",
+      "level": "intro",
+      "topics": [
+        "Praat",
+        "voice onset time",
+        "formants",
+        "fundamental frequency"
+      ],
+      "year": "2025 (October tutorials), undated lab manual",
+      "cost": "free",
+      "description": "Eight labs for LING 4220 include links to practice recordings. Lab 2 compares stop consonants in English and French. Two separate LING 2110 tutorials show how to plot Tongan vowels and check a pitch estimate by measuring one waveform cycle. The instructions are public, but some tutorial files require access to York’s eClass.",
+      "why": "Measure the time between a stop’s release burst and the onset of regular pulses. What happens to the sign of the measurement when voicing starts before release?",
+      "topic": "acoustic-phonetics"
+    },
+    {
+      "title": "VowSpace",
+      "url": "https://github.com/alicagank/VowSpace",
+      "org": "Ali Çağan Kaya",
+      "type": "tool",
+      "level": "intermediate",
+      "topics": [
+        "vowel formants",
+        "speaker normalization",
+        "F1 and F2",
+        "vowel plots"
+      ],
+      "year": "2026 (v1.4.5)",
+      "cost": "free",
+      "description": "This desktop tool plots the first two vowel formants (F1 and F2) from recordings or tables. Three tutorials cover plotting Turkish vowels, comparing two speakers and applying Lobanov normalization to American English vowels. The last exercise converts each formant measurement to a z-score for that speaker. The software is available under GPL-3.0.",
+      "why": "Group the points by speaker, then by vowel, and compare the plots before and after normalization.",
+      "topic": "acoustic-phonetics"
     }
   ]
 }

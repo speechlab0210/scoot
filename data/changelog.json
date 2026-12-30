@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "change": "Added a Praat lab manual and VowSpace tutorials. Clarified which Rimay Challenge data teams may use for training and when they will receive the blind test.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-30",
       "change": "Added the diffTLM vocal tract demo and the UCU Audio Processing Course. Updated the CMU and HSE course guides and expanded the SLT 2026 keynote summary.",
       "source": "daily review"
