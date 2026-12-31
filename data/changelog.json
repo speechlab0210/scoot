@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "change": "Added the NYU Source–Filter Vowel Lab and FunASR subtitle exercises. Updated the free revision of Human and Machine Hearing and the release notes for ESPnet and F5-TTS.",
+      "source": "daily review"
+    },
+    {
       "date": "2026-12-31",
       "change": "Added a Praat lab manual and VowSpace tutorials. Clarified which Rimay Challenge data teams may use for training and when they will receive the blind test.",
       "source": "daily review"

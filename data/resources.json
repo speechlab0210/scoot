@@ -527,9 +527,9 @@
         "diarization",
         "end-to-end"
       ],
-      "year": "2026 (release 202612.post1)",
+      "year": "2026 (release 202612.post2)",
       "cost": "free",
-      "description": "PyTorch toolkit with Kaldi-style recipes for ASR, TTS, speech translation, enhancement, diarization, SSL, and singing synthesis across dozens of corpora, plus a pretrained model zoo. Apache-2.0; release 202612.post1 was published on 8 December 2026 (UTC) and includes a security fix for loading untrusted ESPnet3 model bundles.",
+      "description": "ESPnet provides PyTorch recipes for speech recognition, synthesis, translation, enhancement, speaker diarization and singing voice synthesis. The recipes cover data preparation through evaluation, and the model zoo offers pretrained models. Release 202612.post2, published on 31 December 2026, adds a security fix for loading joint speech enhancement models in ESPnet2 and ESPnet3. The code uses the Apache 2.0 license.",
       "why": "Provides recipes from data preparation to evaluation across multiple speech-processing tasks.",
       "legacy_category": "toolkits",
       "topic": "asr-toolkits"
@@ -681,9 +681,9 @@
         "flow matching",
         "diffusion transformer"
       ],
-      "year": "2025 (v1 model), package 1.2.1 in 2026",
+      "year": "2025 (v1 model), package 1.2.2 in 2026",
       "cost": "free",
-      "description": "Zero-shot voice-cloning TTS using flow matching with a Diffusion Transformer, trained on 100k hours of multilingual data (Emilia). Provides training, fine-tuning, CLI, and Gradio inference. v1 base model released March 2025; code MIT, checkpoints CC-BY-NC.",
+      "description": "F5-TTS uses flow matching and a diffusion transformer for zero-shot speech synthesis. The authors trained it on 100,000 hours of multilingual speech from the Emilia dataset. The project includes training and fine-tuning guides, a command-line tool and a web interface. Package 1.2.2 fixes word spacing in Latin text with accented letters and preserves word boundaries during pinyin conversion. The code uses the MIT license and the pretrained weights use CC BY-NC.",
       "why": "Provides inference examples and training and fine-tuning guides for flow-matching speech synthesis.",
       "legacy_category": "toolkits",
       "topic": "synthesis-toolkits"
@@ -2071,9 +2071,9 @@
         "auditory-front-ends",
         "machine-hearing"
       ],
-      "year": "2017 book; free 2018 draft; CARFAC v2 2024",
+      "year": "2017 book, corrected draft December 2026, CARFAC v2 (2024)",
       "cost": "free",
-      "description": "Author's free draft PDF of Lyon's 'Human and Machine Hearing' (Cambridge, 2017; 2018 errata-corrected version), covering cochlear filtering, gammatone/PZFC filterbanks and the CARFAC digital cochlea, linking auditory models to speech and machine-hearing front-ends. CARFAC code (MATLAB/NumPy/JAX) is available separately.",
+      "description": "Richard Lyon offers a free revision of his 2017 Cambridge University Press book, corrected through 31 December 2026. The author provides a 74 MB PDF and a smaller copy of about 10 MB. Section 5.10 connects auditory models to speech recognition. Chapter 9 introduces gammatone filters, and Chapters 14 and 15 explain cochlear mechanics and the CARFAC digital model. Separate CARFAC v2 implementations are available in MATLAB, NumPy and JAX.",
       "why": "Bridges hearing science and engineering; free, with runnable CARFAC cochlear-model code.",
       "legacy_category": "hearing",
       "topic": "auditory-phonetics"
@@ -3015,6 +3015,42 @@
       "description": "This desktop tool plots the first two vowel formants (F1 and F2) from recordings or tables. Three tutorials cover plotting Turkish vowels, comparing two speakers and applying Lobanov normalization to American English vowels. The last exercise converts each formant measurement to a z-score for that speaker. The software is available under GPL-3.0.",
       "why": "Group the points by speaker, then by vowel, and compare the plots before and after normalization.",
       "topic": "acoustic-phonetics"
+    },
+    {
+      "title": "Source–Filter Vowel Lab",
+      "url": "https://www.cns.nyu.edu/~eero/math-tools/Handouts/source-filter-vowel-lab.html",
+      "org": "New York University, Mathematical Tools for Neural and Cognitive Science",
+      "type": "tutorial",
+      "level": "intro",
+      "topics": [
+        "harmonics",
+        "pitch",
+        "vowel formants",
+        "source-filter model"
+      ],
+      "year": "2026 (fall course)",
+      "cost": "free",
+      "description": "Choose one of five vowels and change the pitch while watching the spacing between harmonics. Then hold the pitch steady and switch from “beet” to “boot” to see which harmonics the vocal tract amplifies. Three plots show the source, the filter and the resulting vowel. You can also adjust the first three formants and play the sound.",
+      "why": "Try to change the pitch while keeping the vowel recognizable. Which peaks stay in place?",
+      "topic": "sound"
+    },
+    {
+      "title": "FunASR",
+      "url": "https://github.com/modelscope/FunASR",
+      "org": "FunASR contributors (ModelScope)",
+      "type": "tool",
+      "level": "intermediate",
+      "topics": [
+        "speech recognition",
+        "subtitles",
+        "stereo channels",
+        "speaker diarization"
+      ],
+      "year": "2026 (v1.5.0)",
+      "cost": "free",
+      "description": "The command-line guide shows how to turn a nine-second Mandarin video into timed subtitles on a CPU. A second example moves the same voice from the left channel to the right and back. The L and R labels tell you which channel was active. For speakers mixed on one track, the guide shows how to request speaker labels. The code uses the MIT license. Model weights have separate terms.",
+      "why": "Compare the subtitle timestamps with the audio and check whether a change of channel coincides with a change of speaker.",
+      "topic": "asr-toolkits"
     }
   ]
 }
