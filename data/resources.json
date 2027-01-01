@@ -777,8 +777,8 @@
       ],
       "year": "2026 (v1.1.0)",
       "cost": "free",
-      "description": "Python library for audio and music analysis: loading, spectrograms, mel features, MFCCs, pitch tracking, beat detection, and visualization utilities. v1.0.0 (first stable-API release) released August 2026; ISC license.",
-      "why": "Provides Python audio-analysis functions alongside tutorials and an API reference.",
+      "description": "This Python library provides tools for spectrograms, mel-frequency cepstral coefficients (MFCCs), pitch tracking, beat detection and visualization. A tutorial shows why processing a recording in blocks can change its MFCCs. By default, each block sets its decibel threshold relative to its own peak. Version 1.1.0 adds StreamBridge for live audio input. The library uses the ISC license.",
+      "why": "Compare the same frames in a quiet passage with and without a louder passage in the block. Repeat with a fixed reference and top_db=None to isolate the effect of the threshold.",
       "legacy_category": "toolkits",
       "topic": "signal-processing"
     },
@@ -3051,6 +3051,42 @@
       "description": "The command-line guide shows how to turn a nine-second Mandarin video into timed subtitles on a CPU. A second example moves the same voice from the left channel to the right and back. The L and R labels tell you which channel was active. For speakers mixed on one track, the guide shows how to request speaker labels. The code uses the MIT license. Model weights have separate terms.",
       "why": "Compare the subtitle timestamps with the audio and check whether a change of channel coincides with a change of speaker.",
       "topic": "asr-toolkits"
+    },
+    {
+      "title": "CS578 Digital Speech Signal Processing",
+      "url": "https://www.csd.uoc.gr/~hy578/",
+      "org": "University of Crete, Yannis Stylianou",
+      "type": "course",
+      "level": "advanced",
+      "topics": [
+        "speech analysis",
+        "linear prediction",
+        "speech coding",
+        "speech enhancement"
+      ],
+      "year": "2026–27 (winter semester)",
+      "cost": "free",
+      "description": "Start by measuring energy and counting zero crossings in short frames to distinguish voiced speech, unvoiced speech and silence. Then compare wideband and narrowband spectrograms. In the linear prediction project, students complete a Python template to analyze and resynthesize speech. The lecture slides and project briefs are public. Some assignments use materials from earlier years.",
+      "why": "Compare the waveform of a speech frame with its prediction error to see what the linear predictor captures.",
+      "topic": "signal-processing"
+    },
+    {
+      "title": "SS414 Introduction to Digital Signal Processing",
+      "url": "https://www.kamperh.com/ss414/",
+      "org": "Herman Kamper",
+      "type": "course",
+      "level": "intermediate",
+      "topics": [
+        "sampling",
+        "Fourier analysis",
+        "spectrograms",
+        "digital filters"
+      ],
+      "year": "2025–26 (updated December 2026)",
+      "cost": "free",
+      "description": "Slides and short videos cover sampling, aliasing and Fourier analysis. The lesson on the short-time Fourier transform follows a tone whose frequency varies over time and shows its spectrogram. Later lessons explain how to filter a continuous stream in blocks and how to narrow the band of frequencies removed by a notch filter. The course materials carry a CC BY-SA 4.0 license.",
+      "why": "Follow the tone in the spectrogram, then use the filter diagrams to predict which frequencies a notch filter would suppress.",
+      "topic": "signal-processing"
     }
   ]
 }
